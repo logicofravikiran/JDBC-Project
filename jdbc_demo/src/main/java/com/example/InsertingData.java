@@ -8,7 +8,7 @@ public class InsertingData {
         String userName = "root";
         String pass = "R@vi824748";
         String query = "INSERT INTO customers \n" + //
-                "VALUES(6,\"Michael\",\"Jordan\",\"USA\",1000,null)";
+                "VALUES(18,\"Ravikiran\",\"Shinde\",\"INDIA\",10000,7219191919)";
 
         Class.forName("com.mysql.cj.jdbc.Driver"); // 2. Load and register the driver
 
